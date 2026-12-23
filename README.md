@@ -11,7 +11,7 @@
 Требуется Python 3.10+.
 
 ```powershell
-cd C:\Users\podym\Downloads\project_v5
+cd C:\Users\\Downloads\project_v5
 pip install -r requirements.txt
 ```
 
