@@ -98,27 +98,3 @@ python -c "import sqlite3; c=sqlite3.connect('backend/hydromarket.db'); print(c.
 
 ---
 
-## Структура проекта
-
-```text
-project_v5/
-├── backend/
-│   ├── __init__.py
-│   ├── database.py      # SQLite: схема, подключение, начальный каталог
-│   ├── parser.py        # Парсер JSON-LD Product
-│   ├── schemas.py       # Pydantic-схемы
-│   └── main.py          # FastAPI-приложение
-├── desktop/
-│   ├── __init__.py
-│   ├── api_client.py
-│   └── hydromarket_desktop.py   # Tkinter UI
-├── requirements.txt
-├── run_backend.bat
-├── run_desktop.bat
-├── README.md
-├── index.html / style.css / app.js / server.js  # ранняя веб-версия (оставлена для истории)
-└── assets/
-```
-
-Файлы веб-версии (`index.html`, `style.css`, `app.js`, `server.js`) — предыдущая
-статическая версия, оставлена для истории. Актуальная архитектура — **backend + desktop**.
