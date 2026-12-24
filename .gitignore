@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+desktop/data/
+backend/*.db
+*.db-journal
+.venv/
+venv/
+.idea/
+*.db
+desktop/*.db
+backend/*.db

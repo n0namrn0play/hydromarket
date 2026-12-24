@@ -1,0 +1,1 @@
+"""ГидроМаркет: backend (FastAPI + SQLite)."""
